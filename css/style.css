@@ -1,0 +1,72 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+nav a {
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ===== CAROUSEL ===== */
+.carousel {
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+  position: relative;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slides img {
+  width: 100%;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* ===== TODO ===== */
+.todo-container {
+  display: grid;
+  gap: 10px;
+  width: 300px;
+  margin: auto;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ===== FIREWORK ===== */
+.firework {
+  width: 100px;
+  height: 100px;
+  margin: auto;
+  display: none;
+  background: radial-gradient(circle, red, yellow, transparent);
+  animation: boom 1s infinite;
+}
+
+@keyframes boom {
+  from { transform: scale(0); }
+  to { transform: scale(1); opacity: 0; }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .carousel { width: 100%; }
+}

@@ -1,0 +1,6 @@
+body { font-family: Arial; padding: 20px; }
+.menu li { margin: 10px 0; }
+.tab-content { display: none; margin-top: 10px; }
+.accordion { width: 100%; padding: 10px; margin-top: 5px; }
+.panel { display: none; padding: 10px; }
+.parallax { background: url('https://picsum.photos/1200/800') fixed; }
